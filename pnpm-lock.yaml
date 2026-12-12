@@ -230,7 +230,7 @@ importers:
         version: 7.0.2
 
   packages/example:
-    dependencies:
+    devDependencies:
       '@astrojs/mdx':
         specifier: ^8.0.0
         version: 8.2.0(@astrojs/markdown-satteri@0.5.0)(astro@7.5.0(@types/node@26.6.12)(jiti@2.6.1)(yaml@2.9.1))
@@ -240,7 +240,6 @@ importers:
       astro-asciidoc:
         specifier: workspace:*
         version: link:../astro-asciidoc
-    devDependencies:
       shiki:
         specifier: 4.6.1
         version: 4.6.1

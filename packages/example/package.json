@@ -10,12 +10,10 @@
     "preview": "astro preview"
   },
   "devDependencies": {
-    "shiki": "4.6.1",
-    "typescript": "7.0.2"
-  },
-  "dependencies": {
     "@astrojs/mdx": "^8.0.0",
     "astro": "7.5.0",
-    "astro-asciidoc": "workspace:*"
+    "astro-asciidoc": "workspace:*",
+    "shiki": "4.6.1",
+    "typescript": "7.0.2"
   }
 }
