@@ -1,12 +1,22 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["config:recommended", ":semanticCommits", "helpers:disableTypesNodeMajor"],
+  "extends": [
+    "config:recommended",
+    ":semanticCommits",
+    "helpers:disableTypesNodeMajor",
+    "customManagers:biomeVersions"
+  ],
   "timezone": "Europe/Berlin",
   "schedule": ["every weekend on the 3rd week of the month"],
   "minimumReleaseAge": "1 day",
   "automergeType": "branch",
   "prHourlyLimit": 0,
   "packageRules": [
+    {
+      "matchPackageNames": ["@biomejs/biome"],
+      "groupName": "devDependencies",
+      "automerge": true
+    },
     {
       "matchDepTypes": ["devDependencies", "packageManager"],
       "groupName": "devDependencies",
