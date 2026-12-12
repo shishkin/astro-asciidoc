@@ -1,6 +1,5 @@
 import { fileURLToPath } from "node:url";
 import type { AstroIntegration, ContentEntryType } from "astro";
-import type { ViteDevServer } from "vite";
 import * as asciidoctor from "./asciidoctor.js";
 
 export type { Options } from "./asciidoctor.js";
@@ -16,7 +15,7 @@ type InternalHookParams = Parameters<
 export default function asciidoc(opts?: asciidoctor.Options): AstroIntegration {
   const asciidocFileExt = ".adoc";
   const { options: documentOptions, highlighters, extensions } = opts ?? {};
-  let server: ViteDevServer;
+  let server: { watcher: { add(path: string): void } };
   const watchedIncludes = new Map<string, Set<string>>();
 
   function watchIncludes(file: string, includes: string[]) {
@@ -76,7 +75,7 @@ export default function asciidoc(opts?: asciidoctor.Options): AstroIntegration {
               {
                 name: "vite-plugin-astro-asciidoc",
                 configureServer(s) {
-                  server = s as ViteDevServer;
+                  server = s;
                   s.watcher.on("change", async (changed) => {
                     for (const [file, includes] of watchedIncludes) {
                       if (!includes.has(changed)) {
