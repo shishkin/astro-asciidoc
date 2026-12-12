@@ -58,8 +58,9 @@
     "@asciidoctor/core": "4.3.0"
   },
   "devDependencies": {
+    "@types/node": "26",
     "astro": "7.5.0",
-    "tsdown": "0.23.1",
+    "tsdown": "0.23.10",
     "typescript": "7.0.2"
   },
   "peerDependencies": {

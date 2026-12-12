@@ -86,13 +86,11 @@ const { title = "Astro", headings = [] } = Astro.props;
   <body>
     <nav>
       <ul>
-        {
-          headings.map((h) => (
-            <li>
-              <a href={`#${h.slug}`}>{h.text}</a>
-            </li>
-          ))
-        }
+        {headings.map((h) => (
+          <li>
+            <a href={`#${h.slug}`}>{h.text}</a>
+          </li>
+        ))}
       </ul>
     </nav>
     <main>

@@ -10,7 +10,11 @@
   "schedule": ["every weekend on the 3rd week of the month"],
   "minimumReleaseAge": "1 day",
   "automergeType": "branch",
-  "prHourlyLimit": 0,
+  "lockFileMaintenance": {
+    "enabled": true,
+    "automerge": true,
+    "automergeType": "branch"
+  },
   "packageRules": [
     {
       "matchPackageNames": ["@biomejs/biome"],
@@ -35,6 +39,15 @@
       "groupName": "asciidoctor",
       "automerge": true,
       "matchPackageNames": ["/@asciidoctor//"]
+    },
+    {
+      "groupName": "node",
+      "matchPackageNames": ["node", "@types/node"]
+    },
+    {
+      "matchPackageNames": ["node"],
+      "matchUpdateTypes": ["major"],
+      "automerge": true
     }
   ]
 }
