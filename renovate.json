@@ -3,6 +3,7 @@
   "extends": ["config:recommended", ":semanticCommits", "helpers:disableTypesNodeMajor"],
   "timezone": "Europe/Berlin",
   "schedule": ["every weekend on the 3rd week of the month"],
+  "minimumReleaseAge": "1 day",
   "automergeType": "branch",
   "prHourlyLimit": 0,
   "packageRules": [
