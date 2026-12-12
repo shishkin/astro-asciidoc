@@ -35,6 +35,15 @@
       "groupName": "asciidoctor",
       "automerge": true,
       "matchPackageNames": ["/@asciidoctor//"]
+    },
+    {
+      "groupName": "node",
+      "matchPackageNames": ["node", "@types/node"]
+    },
+    {
+      "matchPackageNames": ["node"],
+      "matchUpdateTypes": ["major"],
+      "automerge": true
     }
   ]
 }
