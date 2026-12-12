@@ -10,7 +10,11 @@
   "schedule": ["every weekend on the 3rd week of the month"],
   "minimumReleaseAge": "1 day",
   "automergeType": "branch",
-  "prHourlyLimit": 0,
+  "lockFileMaintenance": {
+    "enabled": true,
+    "automerge": true,
+    "automergeType": "branch"
+  },
   "packageRules": [
     {
       "matchPackageNames": ["@biomejs/biome"],
