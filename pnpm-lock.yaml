@@ -210,8 +210,8 @@ importers:
   packages/astro-asciidoc:
     dependencies:
       '@asciidoctor/core':
-        specifier: 4.3.0
-        version: 4.3.0
+        specifier: 4.4.0
+        version: 4.4.0
       '@astrojs/mdx':
         specifier: ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
         version: 8.2.0(@astrojs/markdown-satteri@0.5.0)(astro@7.5.1(@types/node@26.6.12)(jiti@2.6.1)(yaml@2.9.1))
@@ -249,8 +249,8 @@ importers:
 
 packages:
 
-  '@asciidoctor/core@4.3.0':
-    resolution: {integrity: sha512-GjUCNKhhMp7Sbp70biHN7dNS9DvnOqdO1Z4XflgQX7NZ9+GtpFglTaZ8R+VlrL9XqzuJ9KJDcq8FlMD8CSzXDw==}
+  '@asciidoctor/core@4.4.0':
+    resolution: {integrity: sha512-9jSrCqFABI1rvpN/hcNEJaPxnkdtAmrqsYHxPH7phCjNNQQ3k2PfK21REgtPDPAvrwKB4XtlU5ZfQ7n72jQeqg==}
     engines: {node: '>=20'}
     peerDependencies:
       highlight.js: ^11.0.0
@@ -2878,7 +2878,7 @@ packages:
 
 snapshots:
 
-  '@asciidoctor/core@4.3.0': {}
+  '@asciidoctor/core@4.4.0': {}
 
   '@astrojs/compiler-binding-android-arm64@0.6.0':
     optional: true
